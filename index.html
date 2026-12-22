@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f9fc" />
+
+    <meta name="description"
+        content="Portfolio de Mahouton Ebenezer BOTON, développeur Fullstack au Bénin. Découvrez ses compétences, ses expériences et ses projets web, SaaS et IA." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Mahouton Ebenezer BOTON" />
+
+    <!-- Métadonnées pour le partage sur les réseaux sociaux -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Mahouton Ebenezer BOTON - Développeur Fullstack" />
+    <meta property="og:description"
+        content="Découvrez le parcours, les compétences et les projets de Mahouton Ebenezer BOTON : développement Fullstack, applications SaaS et IA." />
+    <meta property="og:image" content="assets/portrait.webp" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mahouton Ebenezer BOTON - Développeur Fullstack" />
+    <meta name="twitter:description"
+        content="Portfolio professionnel : développement web, projets et expérience IT." />
+
+    <!-- Icône du site -->
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23315eea'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-size='27' font-weight='700' fill='white'%3EEB%3C/text%3E%3C/svg%3E" />
+
+    <title>Mahouton Ebenezer BOTON - Portfolio</title>
+
+    <!-- Détection et application du thème avant le chargement de la page -->
+    <script>
+        (() => {
+            let t;
+
+            try {
+                t = localStorage.getItem("theme");
+            } catch (e) { }
+
+            if (!t) {
+                t = matchMedia("(prefers-color-scheme: dark)").matches
+                    ? "dark"
+                    : "light";
+            }
+
+            document.documentElement.dataset.theme = t;
+        })();
+    </script>
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Lien d'accessibilité permettant de passer directement au contenu -->
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <!-- En-tête et navigation principale -->
+    <header class="site-header">
+        <div class="container nav">
+
+            <a class="brand" href="#accueil" aria-label="Mahouton Ebenezer BOTON - Accueil">
+                EB<span>.</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+                <a href="#accueil">Accueil</a>
+                <a href="#projets">Projets</a>
+                <a href="#apropos">À propos</a>
+                <a href="#competences">Compétences</a>
+                <a href="#experience">Expérience</a>
+                <a href="#formations">Formations</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+
+                <button class="theme-btn" id="themeToggle"
+                    aria-label="Changer de thème" title="Changer de thème">
+                    <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z" />
+                    </svg>
+                </button>
+
+                <button class="menu-btn" id="menuToggle" aria-label="Ouvrir le menu">
+                    <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M4 7h16M4 12h16M4 17h16" />
+                    </svg>
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+    <main id="contenu">
+
+        <!-- Section d'accueil : présentation principale -->
+        <section class="hero" id="accueil">
+            <div class="container hero-grid">
+
+                <div class="hero-copy">
+                    <h1>Mahouton Ebenezer <span>BOTON</span></h1>
+
+                    <p class="hero-sub">
+                        Développeur Fullstack passionné par l’IA, je conçois des
+                        applications web et des solutions numériques utiles, fiables et
+                        adaptées aux besoins réels.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projets">
+                            Découvrir mes projets
+                            <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17 17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+
+                        <a class="btn btn-secondary" href="#contact">
+                            Me contacter
+                        </a>
+                    </div>
+
+                    <div class="hero-meta">
+                        <span>
+                            <i class="dot"></i>
+                            Disponible pour de nouvelles opportunités
+                        </span>
+
+                        <span>
+                            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"
+                                fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                                <circle cx="12" cy="10" r="2.5" />
+                            </svg>
+                            Cotonou, Bénin
+                        </span>
+                    </div>
+                </div>
+
+                <div class="photo-wrap">
+                    <div class="photo-accent"></div>
+
+                    <div class="photo-frame">
+                        <img loading="eager" fetchpriority="high"
+                            src="assets/portrait-cutout.png"
+                            alt="Portrait de Mahouton Ebenezer BOTON" />
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section des projets réalisés et expérimentations -->
+        <section class="section" id="projets" style="background: var(--surface2)">
+            <div class="container">
+
+                <div class="section-head">
+                    <div class="kicker">Projets</div>
+
+                    <h2>
+                        Des projets concrets, du web à l’intelligence artificielle.
+                    </h2>
+
+                    <p class="section-intro">
+                        Des applications développées, des prototypes et des
+                        expérimentations.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- Projet ScopePilot -->
+                    <article class="project-card" data-project="scopepilot">
+                        <div class="shot">
+                            <img src="assets/captures/scopepilot.png"
+                                alt="Capture du projet ScopePilot" loading="lazy" />
+                        </div>
+
+                        <h3>ScopePilot</h3>
+
+                        <p>
+                            Application SaaS de gestion commerciale permettant de structurer
+                            le suivi des clients, la préparation de propositions
+                            commerciales et la création de devis.
+                        </p>
+
+                        <div class="chips">
+                            <span class="chip">React</span>
+                            <span class="chip">TypeScript</span>
+                            <span class="chip">Vite</span>
+                            <span class="chip">Tailwind CSS</span>
+                            <span class="chip">Supabase</span>
+                        </div>
+
+                        <div class="project-duration">Décembre 2026</div>
+
+                        <div class="project-link">
+                            <a class="visit" href="https://scopepilot-ebon.vercel.app/"
+                                target="_blank" rel="noopener noreferrer">
+                                <span>Visiter le site</span>
+                                <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M7 17 17 7M8 7h9v9" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Projet Monitoring App -->
+                    <article class="project-card" data-project="monitoring">
+                        <div class="shot">
+                            <img src="assets/captures/monitoring.png"
+                                alt="Capture du projet Monitoring" loading="lazy" />
+                        </div>
+
+                        <h3>Monitoring App</h3>
+
+                        <p>
+                            Application de surveillance de la disponibilité de sites et
+                            services web, avec vérifications périodiques, suivi des
+                            incidents, historique et alertes par e-mail.
+                        </p>
+
+                        <div class="chips">
+                            <span class="chip">Laravel</span>
+                            <span class="chip">PHP</span>
+                            <span class="chip">MySQL</span>
+                            <span class="chip">Blade</span>
+                            <span class="chip">JavaScript</span>
+                        </div>
+
+                        <div class="project-duration">Mars - Juillet 2025</div>
+
+                        <!-- Lien de visite désactivé pour le moment -->
+                        <!--
+                        <div class="project-link">
+                            <a class="visit" href="" target="_blank" rel="noopener noreferrer">
+                                <span>Visiter le site</span>
+                                <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M7 17 17 7M8 7h9v9" />
+                                </svg>
+                            </a>
+                        </div>
+                        -->
+                    </article>
+
+                    <!-- Projet SkillBridge AI -->
+                    <article class="project-card" data-project="skillbridge">
+                        <div class="shot">
+                            <img src="assets/captures/skillbridge.png"
+                                alt="Capture du projet SkillBridge" loading="lazy" />
+                        </div>
+
+                        <h3>SkillBridge AI</h3>
+
+                        <p>
+                            Plateforme spécialisée dans l’analyse et l’adaptation de
+                            compétences et d’instructions IA entre différents
+                            environnements, avec une ambition d’évolution vers un outil
+                            multi-plateforme.
+                        </p>
+
+                        <div class="chips">
+                            <span class="chip">Laravel</span>
+                            <span class="chip">PHP</span>
+                            <span class="chip">React</span>
+                            <span class="chip">TypeScript</span>
+                            <span class="chip">API IA</span>
+                        </div>
+
+                        <div class="project-duration">Décembre 2026</div>
+
+                        <div class="project-link">
+                            <a class="visit" href="" target="_blank" rel="noopener noreferrer">
+                                <span>Visiter le site</span>
+                                <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M7 17 17 7M8 7h9v9" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Projet GUEV -->
+                    <article class="project-card" data-project="guev">
+                        <div class="shot">
+                            <img src="assets/captures/guev.png"
+                                alt="Capture du projet GUEV" loading="lazy" />
+                        </div>
+
+                        <h3>GUEV</h3>
+
+                        <p>
+                            Site e-commerce conçu pour une boutique : consultation des
+                            produits, panier, gestion des commandes, compte utilisateur et
+                            interface d’administration.
+                        </p>
+
+                        <div class="chips">
+                            <span class="chip">PHP</span>
+                            <span class="chip">MySQL</span>
+                            <span class="chip">HTML</span>
+                            <span class="chip">CSS</span>
+                            <span class="chip">JavaScript</span>
+                        </div>
+
+                        <div class="project-duration">Avril - Juillet 2025</div>
+
+                        <div class="project-link">
+                            <a class="visit" href="https://guev.vercel.app/"
+                                target="_blank" rel="noopener noreferrer">
+                                <span>Visiter le site</span>
+                                <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M7 17 17 7M8 7h9v9" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Projet TaskFlow -->
+                    <article class="project-card" data-project="taskflow">
+                        <div class="shot">
+                            <img src="assets/captures/taskflow.png"
+                                alt="Capture du projet TaskFlow" loading="lazy" />
+                        </div>
+
+                        <h3>TaskFlow</h3>
+
+                        <p>
+                            Application de gestion de tâches avec tableau de bord, suivi de
+                            progression, export CSV et authentification avec gestion de
+                            sessions et protection CSRF.
+                        </p>
+
+                        <div class="chips">
+                            <span class="chip">PHP POO</span>
+                            <span class="chip">MySQL</span>
+                            <span class="chip">HTML</span>
+                            <span class="chip">CSS</span>
+                            <span class="chip">JavaScript</span>
+                        </div>
+
+                        <div class="project-duration">Octobre 2026</div>
+
+                        <div class="project-link">
+                            <a class="visit" href="https://taskflow-six-gold-83.vercel.app/"
+                                target="_blank" rel="noopener noreferrer">
+                                <span>Visiter le site</span>
+                                <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M7 17 17 7M8 7h9v9" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section class="section" id="apropos">
+            <div class="container">
+
+                <div class="section-head">
+                    <div class="kicker about-title">À propos</div>
+
+                    <p class="section-intro">
+                        Diplômé d’une Licence en Informatique de Gestion de l’IUT de
+                        l’Université de Parakou, avec la mention Très Bien, je m’intéresse
+                        à la conception de solutions numériques fiables, utiles et faciles
+                        à prendre en main. J’aime comprendre les besoins, apprendre de
+                        nouvelles technologies et transformer des idées en applications
+                        concrètes.
+                    </p>
+                </div>
+
+                <div class="facts about-facts">
+
+                    <div class="fact">
+                        <b>Stage à la LNB</b>
+                        <span>
+                            Direction des Systèmes d’Information, avril à octobre 2026
+                        </span>
+                    </div>
+
+                    <div class="fact">
+                        <b>Licence</b>
+                        <span>Informatique de Gestion, IUT de Parakou, 2025</span>
+                    </div>
+
+                    <div class="fact">
+                        <b>Langues</b>
+                        <span>Français, anglais, fon</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section des compétences techniques -->
+        <section class="section" id="competences" style="background: var(--surface2)">
+            <div class="container">
+
+                <div class="section-head">
+                    <div class="kicker">Compétences</div>
+
+                    <h2>Les outils que j’utilise.</h2>
+
+                    <p class="section-intro">
+                        Une sélection de technologies et de domaines pratiqués dans mes
+                        projets et expériences.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <!-- Développement web -->
+                    <article class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M4 7h16M4 12h16M4 17h16" />
+                            </svg>
+                        </div>
+
+                        <h3>Développement web</h3>
+
+                        <div class="chips">
+                            <span class="chip">HTML5</span>
+                            <span class="chip">CSS3</span>
+                            <span class="chip">JavaScript</span>
+                            <span class="chip">PHP</span>
+                            <span class="chip">TypeScript</span>
+                        </div>
+                    </article>
+
+                    <!-- Frameworks et outils de développement -->
+                    <article class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <rect x="4" y="4" width="16" height="16" rx="3" />
+                                <path d="M8 8h8M8 12h8M8 16h5" />
+                            </svg>
+                        </div>
+
+                        <h3>Frameworks & outils</h3>
+
+                        <div class="chips">
+                            <span class="chip">Laravel</span>
+                            <span class="chip">React</span>
+                            <span class="chip">Vite</span>
+                            <span class="chip">Tailwind CSS</span>
+                            <span class="chip">Git</span>
+                            <span class="chip">GitHub</span>
+                            <span class="chip">VS Code</span>
+                        </div>
+                    </article>
+
+                    <!-- Bases de données -->
+                    <article class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <ellipse cx="12" cy="5" rx="8" ry="3" />
+                                <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />
+                            </svg>
+                        </div>
+
+                        <h3>Bases de données</h3>
+
+                        <div class="chips">
+                            <span class="chip">MySQL</span>
+                            <span class="chip">PostgreSQL</span>
+                            <span class="chip">Supabase</span>
+                            <span class="chip">Modélisation</span>
+                            <span class="chip">SQL</span>
+                        </div>
+                    </article>
+
+                    <!-- Systèmes et réseaux -->
+                    <article class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="6" cy="12" r="2.5" />
+                                <circle cx="18" cy="6" r="2.5" />
+                                <circle cx="18" cy="18" r="2.5" />
+                                <path d="m8.3 10.8 7.4-3.6M8.3 13.2l7.4 3.6" />
+                            </svg>
+                        </div>
+
+                        <h3>Systèmes & réseaux</h3>
+
+                        <div class="chips">
+                            <span class="chip">Windows</span>
+                            <span class="chip">Administrateur réseau</span>
+                            <span class="chip">OpenVPN</span>
+                        </div>
+                    </article>
+
+                    <!-- Supervision et maintenance -->
+                    <article class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 7v5l3 2" />
+                            </svg>
+                        </div>
+
+                        <h3>Supervision & maintenance</h3>
+
+                        <div class="chips">
+                            <span class="chip">Monitoring</span>
+                            <span class="chip">UptimeRobot</span>
+                            <span class="chip">Maintenance web</span>
+                        </div>
+                    </article>
+
+                    <!-- Outils professionnels -->
+                    <article class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <rect x="4" y="4" width="16" height="16" rx="2" />
+                                <path d="M8 8h8v8H8zM4 10h4M16 14h4" />
+                            </svg>
+                        </div>
+
+                        <h3>Outils professionnels</h3>
+
+                        <div class="chips">
+                            <span class="chip">Microsoft 365</span>
+                            <span class="chip">Assistance IT</span>
+                            <span class="chip">API IA</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section des expériences professionnelles -->
+        <section class="section" id="experience">
+            <div class="container">
+
+                <div class="section-head">
+                    <div class="kicker">Expérience</div>
+
+                    <h2>
+                        Une expérience au contact des systèmes d’information.
+                    </h2>
+                </div>
+
+                <!-- Expérience à la LNB -->
+                <article class="experience-card">
+                    <div class="experience-date">Avril - Octobre 2026</div>
+
+                    <div>
+                        <h3>Stagiaire - Direction des Systèmes d’Information</h3>
+
+                        <div class="company">
+                            Loterie Nationale du Bénin (LNB) · Cotonou
+                        </div>
+
+                        <ul>
+                            <li>Administration et suivi du réseau informatique.</li>
+                            <li>Supervision des plateformes et services informatiques.</li>
+                            <li>
+                                Maintenance et amélioration d’applications web internes.
+                            </li>
+                            <li>
+                                Déploiement de Microsoft Office 365 et de la messagerie
+                                professionnelle.
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Expérience chez Future Leaders -->
+                <article class="experience-card" style="margin-top: 18px">
+                    <div class="experience-date">Avril - Juillet 2025</div>
+
+                    <div>
+                        <h3>Stagiaire universitaire en développement web</h3>
+
+                        <p class="company">Future Leaders · Parakou, Bénin</p>
+
+                        <ul>
+                            <li>
+                                Initiation à WordPress : installation de thèmes et plugins,
+                                personnalisation et mesures de sécurité.
+                            </li>
+                            <li>
+                                Formation à WinDev : découverte de l’environnement, gestion de
+                                projet et création d’interfaces graphiques.
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Section des formations complémentaires et certifications -->
+        <section class="section" id="formations">
+            <div class="container">
+
+                <div class="section-head">
+                    <div class="kicker">Formations complémentaires</div>
+
+                    <h2>Apprentissage continu et certifications.</h2>
+
+                    <p class="section-intro">
+                        Des formations complémentaires autour du numérique, de la
+                        productivité et de l’intelligence artificielle.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <!-- Formation AUF -->
+                    <article class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">AUF</div>
+
+                        <h3>Agence Universitaire de la Francophonie</h3>
+
+                        <p>
+                            Optimiser sa présence digitale pour réussir son insertion ;
+                            gestion du temps et productivité.
+                        </p>
+
+                        <div class="project-duration">Février 2025</div>
+                    </article>
+
+                    <!-- Formation Google Cloud -->
+                    <article class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">AI</div>
+
+                        <h3>Introduction à l’IA générative</h3>
+
+                        <p>
+                            Parcours d’apprentissage de l’IA générative - Google Cloud
+                            Skills Boost.
+                        </p>
+
+                        <div class="project-duration">2025</div>
+                    </article>
+
+                    <!-- Formation LinkedIn Learning -->
+                    <article class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">AI</div>
+
+                        <h3>Découvrir l’IA générative</h3>
+
+                        <p>
+                            Formation LinkedIn Learning consacrée à la découverte de
+                            l’intelligence artificielle générative.
+                        </p>
+
+                        <div class="project-duration">Certificat obtenu</div>
+                    </article>
+
+                </div>
+
+                <!-- Qualités personnelles -->
+                <div class="facts" style="margin-top: 22px">
+                    <div class="fact">
+                        <b>Qualités</b>
+                        <span>Créativité · Travail d’équipe · Curiosité</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section de contact -->
+        <section class="section" id="contact">
+            <div class="container">
+
+                <div class="contact-panel">
+
+                    <div class="contact-info">
+                        <div class="kicker">Contact</div>
+
+                        <h2>Parlons de votre prochain projet.</h2>
+
+                        <p>
+                            Vous avez une opportunité, un projet ou une question ?
+                            Envoyez-moi un message.
+                        </p>
+
+                        <div class="contact-detail">
+                            Cotonou, Bénin
+                            <br /><br />
+                            ebenezerboton9@gmail.com
+                            <br /><br />
+                            +229 01 52 53 96 71
+                        </div>
+                    </div>
+
+                    <!-- Formulaire de contact -->
+                    <form class="contact-form" id="contactForm">
+
+                        <div class="field-row">
+
+                            <div class="field">
+                                <label for="name">Nom complet</label>
+                                <input id="name" name="name"
+                                    placeholder="Votre nom" required />
+                            </div>
+
+                            <div class="field">
+                                <label for="email">Adresse e-mail</label>
+                                <input id="email" name="email" type="email"
+                                    placeholder="exemple@gmail.com" required />
+                            </div>
+
+                        </div>
+
+                        <div class="field">
+                            <label for="subject">Sujet</label>
+                            <input id="subject" name="subject"
+                                placeholder="Objet de votre message" required />
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message"
+                                placeholder="Décrivez votre demande..." required></textarea>
+                        </div>
+
+                        <button class="btn btn-primary" type="submit">
+                            Préparer mon message
+                        </button>
+
+                        <div class="form-note">
+                            Erreur lors de l'envoi du message ? Vous pouvez m’écrire
+                            directement à
+                            <a href="mailto:ebenezerboton9@gmail.com">
+                                ebenezerboton9@gmail.com
+                            </a>
+                        </div>
+
+                        <div class="form-status" id="formStatus" aria-live="polite"></div>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="fg">
+
+                <!-- Identité et réseaux sociaux -->
+                <div>
+                    <div class="fbrand">
+                        <a class="brand" href="#accueil"
+                            aria-label="Mahouton Ebenezer BOTON - Accueil">
+                            EB<span>.</span>
+                        </a>
+
+                        <b>Mahouton Ebenezer BOTON</b>
+                    </div>
+
+                    <p class="ftag">
+                        Développeur Fullstack passionné par la création d’applications web
+                        utiles, fiables et bien conçues.
+                    </p>
+
+                    <div class="ficons">
+
+                        <a href="https://github.com/Ebenboton"
+                            data-social="github" aria-label="GitHub">
+                            <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/ebenezer-m-boton"
+                            data-social="linkedin" aria-label="LinkedIn">
+                            <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+
+                        <a href="tel:+2290152539671" aria-label="Téléphone">
+                            <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </a>
+
+                        <a href="mailto:ebenezerboton9@gmail.com" aria-label="E-mail">
+                            <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="m22 7-10 5L2 7" />
+                            </svg>
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- Navigation du pied de page -->
+                <nav aria-label="Navigation de pied de page">
+                    <h3>Navigation</h3>
+
+                    <ul class="flist">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#projets">Projets</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#competences">Compétences</a></li>
+                        <li><a href="#experience">Expérience</a></li>
+                        <li><a href="#formations">Formations</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Coordonnées de contact -->
+                <div>
+                    <h3>Contact</h3>
+
+                    <div class="fcontact">
+
+                        <div>
+                            <small>E-mail</small>
+                            <a href="mailto:ebenezerboton9@gmail.com">
+                                ebenezerboton9@gmail.com
+                            </a>
+                        </div>
+
+                        <div>
+                            <small>Téléphone</small>
+                            <a href="tel:+2290152539671">
+                                +229 01 52 53 96 71
+                            </a>
+                        </div>
+
+                        <div>
+                            <small>Localisation</small>
+                            Cotonou, Bénin
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="fbottom text-center">
+                <span class="copyright">
+                    Copyright ©2026 Portfolio Ebenezer M. BOTON - Tous droits réservés
+                </span>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bouton de retour en haut de page -->
+    <a class="back-top" href="#accueil" aria-label="Retour en haut de page">
+        <svg class="fi" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+    </a>
+
+    <!-- Chargement du JavaScript principal -->
+    <script src="app.js" defer></script>
+
+</body>
+
+</html>
